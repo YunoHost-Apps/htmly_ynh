@@ -7,7 +7,7 @@ name = "Htmly"
 description.en = "Databaseless PHP blogging platform"
 description.fr = "Plateforme de blog PHP sans base de données"
 
-version = "3.1.1~ynh2"
+version = "3.1.2~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -58,8 +58,8 @@ ram.runtime = "15M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/danpros/htmly/archive/refs/tags/v3.1.1.tar.gz"
-    sha256 = "a458ab4d5b165f6f42859d1af7e1714e9ebc07c59ad0c77ae333970197a127be"
+    url = "https://github.com/danpros/htmly/archive/refs/tags/v3.1.2.tar.gz"
+    sha256 = "a8644ea9e7fe75066199d797492c0916a7a550d8f49eac6daf8bd1c59b80a48b"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
